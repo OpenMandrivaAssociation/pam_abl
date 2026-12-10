@@ -10,6 +10,7 @@ Url:		https://sourceforge.net/projects/pam-abl/
 Source0:	http://downloads.sourceforge.net/project/%{oname}/%{oname}/%{oname}-%{version}.tar.gz
 Patch0:		pam_abl-0.6.0-whitelistroot.patch
 BuildRequires:	cmake
+BuildRequires:	make
 BuildRequires:	db-devel
 BuildRequires:	pam-devel
 
